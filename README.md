@@ -1,0 +1,1 @@
+This repository is a collection for my solutions to the Advent of Code 2026 challenge.
